@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "formatter": true,
+  "model": "claude-agent/sonnet",
+  "agent": {
+    "build": {
+      "model": "claude-agent/sonnet"
+    },
+    "plan": {
+      "model": "claude-agent/opus"
+    }
+  },
+  "provider": {
+    "claude-agent": {
+      "options": {
+        "env": {
+          "CLAUDE_CODE_DISABLE_ADVISOR_TOOL": "1",
+          "CLAUDE_CODE_DISABLE_AUTO_MEMORY": "1",
+          "CLAUDE_CODE_DISABLE_BACKGROUND_TASKS": "1",
+          "DISABLE_AUTOUPDATER": "1",
+          "DISABLE_TELEMETRY": "1",
+          "DISABLE_ERROR_REPORTING": "1"
+        }
+      }
+    }
+  }
+}
